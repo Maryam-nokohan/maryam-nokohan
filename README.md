@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Mary</h1>
-<h3 align="center">A computer engineering student</h3>
+<h3 align="center">A Computer Science Student</h3>
 
 
 - <h3 align="left">About Me:</h3>
